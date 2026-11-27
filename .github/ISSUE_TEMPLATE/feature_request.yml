@@ -1,0 +1,32 @@
+name: "Proposition d'Amélioration / Nouveau Module"
+description: "Proposer une nouvelle fonctionnalité, un module d'audit ou une amélioration de l'OS."
+title: "[Idée] "
+labels: ["enhancement", "module-idea"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Domaine"
+      options:
+        - "Système Live OS (GRUB, Wi-Fi/BT, Tor, LUKS)"
+        - "Interface Bureau & Thèmes"
+        - "Nouveau Module Sécurité / Plugin"
+        - "Règles YAML / Templates"
+        - "Documentation & Traduction"
+        - "Portail Web & Communauté"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Besoin ou problème résolu"
+      placeholder: "Expliquez le cas d'usage concret en audit ou en utilisation terrain."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Solution proposée"
+      placeholder: "Décrivez le comportement souhaité (interface, commande CLI, options...)."
+    validations:
+      required: true

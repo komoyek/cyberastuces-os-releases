@@ -1,0 +1,31 @@
+name: "Rapport de Compatibilité Matérielle (Live USB/CD)"
+description: "Partager un retour de boot UEFI/BIOS, GPU, Wi-Fi ou Bluetooth sur votre machine."
+title: "[Matériel] "
+labels: ["hardware-compatibility", "live-iso"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: "Modèle d'ordinateur / Carte mère"
+      placeholder: "Ex. ThinkPad T14 Gen 3, Dell XPS 15, PC fixe..."
+    validations:
+      required: true
+  - type: dropdown
+    id: boot_mode
+    attributes:
+      label: "Mode de démarrage utilisé"
+      options:
+        - "UEFI — Mode Standard RAM"
+        - "UEFI — Mode Compatible GPU (nomodeset)"
+        - "UEFI — Mode Tor Intégral"
+        - "UEFI — Persistance Chiffrée LUKS"
+        - "Legacy BIOS"
+    validations:
+      required: true
+  - type: textarea
+    id: components
+    attributes:
+      label: "Statut GPU / Wi-Fi / Bluetooth / Audio"
+      placeholder: "- GPU : OK / KO (modèle)\n- Wi-Fi : OK / KO (lspci -nnk)\n- Bluetooth : OK / KO\n- Clé USB : Ventoy / Rufus DD / Etcher"
+    validations:
+      required: true

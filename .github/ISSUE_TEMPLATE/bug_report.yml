@@ -1,0 +1,36 @@
+name: "Rapport de Bug"
+description: "Signaler un dysfonctionnement dans l'ISO Live, l'édition Portable Windows ou un module d'audit."
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: "Édition concernée"
+      options:
+        - "Live USB / CD ISO (v6.0.0 amd64)"
+        - "Portable USB Windows (v6.0.0 win64)"
+        - "Machine Virtuelle (VirtualBox / VMware / QEMU)"
+        - "Docker / CLI DevSecOps"
+        - "Portail Web (cyberastucesos.42web.io)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description du bug"
+      placeholder: "Décrivez clairement ce qui s'est passé et ce que vous attendiez."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Étapes pour reproduire"
+      placeholder: "1. Booter en mode ...\n2. Ouvrir le module ...\n3. Observer l'erreur ..."
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: "Environnement & Logs"
+      placeholder: "Modèle PC / VM, mode GRUB (Standard / nomodeset / Tor / LUKS), sortie terminal..."
