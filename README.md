@@ -27,3 +27,12 @@ Toute contribution (tests matériel, idées de modules, règles YAML, traduction
 
 ## Licence Libre
 Distribué sous licence **GNU General Public License v3.0** — voir [LICENSE](LICENSE).
+## Soutenir le Projet (100 % Libre — GNU GPLv3)
+Cyberastuces OS est gratuit, indépendant et sans publicité. Vous pouvez soutenir l'infrastructure (serveurs de build ISO, miroirs, tests matériels) via **BNB Smart Chain (BEP-20)** — compatible **BNB, USDT, ETH (BEP-20) et BTC (BTCB)** :
+
+```text
+Réseau  : BNB Smart Chain (BEP-20) uniquement
+Adresse : 0xbed409eaecb0bf4a9bdc681e7ad4b3a2b6c406a8
+```
+
+Page dédiée & QR Code officiel : https://cyberastucesos.42web.io/sponsor
